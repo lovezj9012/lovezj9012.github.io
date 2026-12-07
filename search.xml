@@ -4,6 +4,31 @@
   
     
     <entry>
+      <title>idea类和方法注释模板</title>
+      <link href="/tools/idea-lei-he-fang-fa-zhu-shi-mo-ban/"/>
+      <url>/tools/idea-lei-he-fang-fa-zhu-shi-mo-ban/</url>
+      
+        <content type="html"><![CDATA[<h2 id="类注释模板"><a href="#类注释模板" class="headerlink" title="类注释模板"></a>类注释模板</h2><p><img src="/./images/2026120816161201.png" alt="2026120816161201"></p><p>在Settings-&gt;Editor-&gt;Live Templates中添加类分组class_template,在class_template中添加类注释模板</p><pre class="line-numbers language-bash" data-language="bash"><code class="language-bash">** * <span class="token variable">$class_name</span>$ * @version V1.0 * @author ZhangSan <span class="token variable">$date</span>$ */<span aria-hidden="true" class="line-numbers-rows"><span></span><span></span><span></span><span></span><span></span></span></code></pre><p>点击edit variables按钮在class_name中选择className()，在date中选择date()</p><h2 id="方法注释模板"><a href="#方法注释模板" class="headerlink" title="方法注释模板"></a>方法注释模板</h2><p><img src="/./images/2026120816161202.png" alt="2026120816161202"><br><img src="/./images/2026120816161203.png" alt="2026120816161203"></p><p>和类注释模板一样，新建method_template分组，添加方法注释模板</p><pre class="line-numbers language-bash" data-language="bash"><code class="language-bash">** * <span class="token variable">$method_name</span>$ * <span class="token variable">$param</span>$ * <span class="token variable">$return</span>$ */<span aria-hidden="true" class="line-numbers-rows"><span></span><span></span><span></span><span></span><span></span></span></code></pre><p>在param中输入脚本</p><pre class="line-numbers language-bash" data-language="bash"><code class="language-bash">groovyScript<span class="token punctuation">(</span><span class="token string">"def result = '';def params = <span class="token entity" title="\&quot;">\"</span><span class="token variable">$&#123;_1&#125;</span><span class="token entity" title="\&quot;">\"</span>.replaceAll('[<span class="token entity" title="\\">\\</span><span class="token entity" title="\\">\\</span>[|<span class="token entity" title="\\">\\</span><span class="token entity" title="\\">\\</span>]|<span class="token entity" title="\\">\\</span><span class="token entity" title="\\">\\</span>s]', '').split(',').toList(); for(i = 0; i &lt; params.size(); i++) &#123;if(params[i] != '')result+='* @param ' + params[i] + ((i &lt; params.size() - 1) ? '<span class="token entity" title="\\">\\</span>r<span class="token entity" title="\\">\\</span>n ' : '')&#125;; return result == '' ? null : '<span class="token entity" title="\\">\\</span>r<span class="token entity" title="\\">\\</span>n ' + result"</span>, methodParameters<span class="token punctuation">(</span><span class="token punctuation">))</span><span aria-hidden="true" class="line-numbers-rows"><span></span></span></code></pre><p>在return中输入脚本</p><pre class="line-numbers language-bash" data-language="bash"><code class="language-bash">groovyScript<span class="token punctuation">(</span><span class="token string">"return <span class="token entity" title="\&quot;">\"</span><span class="token variable">$&#123;_1&#125;</span><span class="token entity" title="\&quot;">\"</span> == 'void' ? null : '<span class="token entity" title="\\">\\</span>r<span class="token entity" title="\\">\\</span>n * @Return ' + <span class="token entity" title="\&quot;">\"</span><span class="token variable">$&#123;_1&#125;</span><span class="token entity" title="\&quot;">\"</span>"</span>, methodReturnType<span class="token punctuation">(</span><span class="token punctuation">))</span><span aria-hidden="true" class="line-numbers-rows"><span></span></span></code></pre><p>参考 <a href="https://blog.csdn.net/MortShi/article/details/136364966">idea模板注释</a></p><p><a href="https://kingdom.blog.csdn.net/article/details/155931177">idea类注释</a></p>]]></content>
+      
+      
+      <categories>
+          
+          <category> Tools </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> Tools </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
       <title>ide配置</title>
       <link href="/tools/ide-pei-zhi/"/>
       <url>/tools/ide-pei-zhi/</url>
